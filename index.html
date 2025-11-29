@@ -1,0 +1,59 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>My Name</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Smooth animated gradient background */
+            background: linear-gradient(120deg, #ff4b1f, #1fddff, #6a11cb, #2575fc);
+            background-size: 400% 400%;
+            animation: bgMove 12s ease infinite;
+
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Typing animation container */
+        .typing {
+            font-size: 55px;
+            font-weight: bold;
+            color: #fff;
+            border-right: 4px solid #fff;
+            white-space: nowrap;
+            overflow: hidden;
+            width: 0;
+            animation: typing 4s steps(20) forwards, blink 0.7s infinite;
+            text-shadow: 0 0 10px #fff, 0 0 25px #00e6ff, 0 0 35px #00e6ff;
+        }
+
+        /* Background animation */
+        @keyframes bgMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Typing effect */
+        @keyframes typing {
+            0% { width: 0 }
+            100% { width: 350px }
+        }
+
+        /* Cursor blinking */
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="typing">Alaguraj</div>
+
+</body>
+</html>
